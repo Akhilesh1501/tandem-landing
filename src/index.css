@@ -1,0 +1,28 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins&family=Source+Sans+Pro&display=swap");
+
+html {
+  scroll-behavior: smooth;
+}
+
+.hero_bg {
+  background-image: url("./assets/images/hero_bg1.svg");
+  width: 100%;
+  height: auto;
+}
+
+.hero_bg2 {
+  background-image: url("./assets/images/hero_bg2.png");
+  width: 100%;
+  height: auto;
+}
+
+nav a.active {
+  text-decoration: none;
+  font-weight: bold;
+  color: white;
+  background-color: #4c3cce;
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
